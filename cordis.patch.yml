@@ -1,0 +1,5 @@
+# 自动任务派发器 · 组合包补丁
+# 一行宿主插件；默认配置由插件内 resolveConfig 处理，可在 profile patch 中用 id: auto-task 覆盖。
+- insert:
+    - id: auto-task
+      name: dsh-auto-task

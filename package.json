@@ -1,0 +1,36 @@
+{
+  "name": "dsh-auto-task",
+  "version": "0.2.1",
+  "description": "自动检测 handoff/d2w 中的 TASK-*.md，创建新的 DSH 会话并发送提示词执行任务。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.2 <0.5.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hzhuay/dsh-auto-task.git"
+  },
+  "homepage": "https://github.com/hzhuay/dsh-auto-task#readme",
+  "bugs": {
+    "url": "https://github.com/hzhuay/dsh-auto-task/issues"
+  }
+}
